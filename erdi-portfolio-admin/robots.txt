@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /assets/uploads/
+Sitemap: http://localhost/erdi-portfolio-admin/sitemap.xml
